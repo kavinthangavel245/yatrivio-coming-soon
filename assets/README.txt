@@ -1,0 +1,1 @@
+Replace this folder contents with logo.png and favicon.ico
